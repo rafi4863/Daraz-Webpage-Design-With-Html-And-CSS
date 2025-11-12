@@ -1,0 +1,388 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F5F5F5;
+}
+
+nav{
+    background-color: #F85606;
+    padding-bottom: 30px;
+    position: sticky;
+    top: 0;
+}
+
+
+.menu-item-parent{
+    padding-top: 10px;
+}
+.menu-item-parent ul{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 120px;
+
+}
+.menu-item-parent ul li{
+    list-style: none;
+    margin: 0 15px;
+}
+.menu-item-parent ul li a{
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.logo-image img{
+    width: 200px;
+    margin-top: 20px;
+    margin-left: 150px;
+    cursor: pointer;
+}
+
+
+.logo-item-parent{
+    display: flex;
+}
+
+.search-and-icon-parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 95px;
+}
+
+.search-and-icon input{
+     width: 550px;
+     height: 48px;
+     font-size: 15px;
+     font-weight: bold;
+     padding: 0 10px;
+}
+.search-icon{
+    color: #F85606;
+    font-size: 20px;
+    padding: 12px;
+    margin-top: -1px;
+    margin-left: -1px;
+    background-color: antiquewhite;
+    cursor: pointer;
+}
+.search-and-icon-cart{
+    
+}
+.search-and-icon-cart i{
+    font-size: 35px;
+    margin-left: 50px;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* header part css code start here */
+
+
+header{
+    
+}
+.baner-image{
+    width: 1200px;
+    margin: auto;
+}
+.baner-image img{
+    width: 100%;
+}
+
+
+
+/* main section code start */
+
+
+main{
+    background-color: #F5F5F5;
+}
+
+.flash-sale{
+   width: 1200px;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size: 20px;
+   margin: auto;
+   margin-top: 20px;
+   padding-top: 20px;
+}
+
+#first-section{
+    background-color: #FFFFFF;
+    width: 1200px;
+    margin: auto;
+    padding-bottom: 40px;
+    margin-bottom: 50px;
+}
+
+.title-area-parent{
+    width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    color: #F85606;
+    margin-top: 20px;
+    border-bottom: 1px solid black;
+}
+.first-title h4{
+    margin-left: 15px;
+    padding-top: 15px;
+}
+
+.button{
+    margin-bottom: 20px;
+    padding-top: 17px;
+}
+.button button{
+    font-size: 16px;
+    font-weight: bold;
+    color: #F85606;
+    margin-right: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #F85606;
+    border-color: #F85606;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+
+
+#first-section-cart-parent{
+    display: grid;
+    width: 1200px;
+    grid-template-columns: repeat(6, 190px);
+    grid-column-gap: 12px;
+    margin-top: 20px;
+}
+
+.first-cart{
+    cursor: pointer;
+}
+.first-cart:hover{
+    box-shadow: 0px 1px 3px gray;
+}
+.first-cart img{
+    height: 200px;
+    width: 100%;
+}
+
+.spacification h5{
+    font-size: 20px;
+    color: #F85606;
+}
+.spacification span del{
+    color: gray;
+}
+
+
+/* second section code start now */
+
+
+#second-section{
+    width: 1200px;
+    margin: auto;
+    background-color: #FFFFFF;
+    margin-bottom: 50px;
+}
+
+.categories{
+    width: 1200px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+.categories h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.categories-container{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+}
+
+.first-box{
+    text-align: center;
+    width: 100%;
+    cursor: pointer;
+}
+.first-box:hover{
+   box-shadow: 1px 1px 5px black;
+}
+.image{
+    padding: 12px 0;
+}
+.image img{
+    height: 90px;
+}
+
+
+
+.forUtitle{
+    width: 1200px;
+    margin: auto;
+}
+
+
+#just-for-you-section-container{
+    background-color: white;
+    width: 1200px;
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 50px;
+}
+
+.just-for-parent{
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-column-gap: 10px;
+    grid-row-gap: 15px;
+    padding: 20px 0px 20px 0px;
+}
+
+.images{
+    transition: 0.5s;
+}
+.images:hover{
+   box-shadow: 3px 3px 3px black; 
+   cursor: pointer;
+}
+.images .img img{
+    width: 100%;
+    height: 200px;
+}
+.title-area{
+    margin-left: 7px;
+}
+.title-area span{
+    color: gray;
+}
+.title-area .৳{
+    font-size: 22px;
+    color: #F85606;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+/* ===== Responsive Media Queries ===== */
+
+/* Large Tablets / small laptops */
+@media (max-width: 1024px) {
+    .menu-item-parent ul {
+        margin-right: 50px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .logo-image img {
+        width: 150px;
+        margin-left: 50px;
+    }
+    .search-and-icon input {
+        width: 350px;
+    }
+    #first-section, .title-area-parent, .flash-sale, #second-section, .categories, .forUtitle, #just-for-you-section-container {
+        width: 95%;
+    }
+    #first-section-cart-parent {
+        grid-template-columns: repeat(3, 1fr);
+        grid-column-gap: 10px;
+    }
+    .categories-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .just-for-parent {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Tablets & Medium Screens */
+@media (max-width: 768px) {
+    .menu-item-parent ul {
+        flex-direction: column;
+        margin-right: 0;
+        padding: 10px 0;
+        text-align: center;
+    }
+    .logo-item-parent {
+        flex-direction: column;
+        align-items: center;
+    }
+    .logo-image img {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .search-and-icon-parent {
+        flex-direction: column;
+        margin-left: 0;
+    }
+    .search-and-icon input {
+        width: 90%;
+        margin-bottom: 10px;
+    }
+    #first-section-cart-parent {
+        grid-template-columns: repeat(2, 1fr);
+        grid-column-gap: 8px;
+    }
+    .categories-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .just-for-parent {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 480px) {
+    .menu-item-parent ul {
+        font-size: 10px;
+    }
+    .logo-image img {
+        width: 120px;
+    }
+    .search-and-icon input {
+        width: 100%;
+        font-size: 14px;
+    }
+    .search-icon {
+        font-size: 16px;
+        padding: 8px;
+        margin-left: 0;
+    }
+    .search-and-icon-cart i {
+        font-size: 28px;
+        margin-left: 20px;
+    }
+    #first-section-cart-parent {
+        grid-template-columns: 1fr;
+    }
+    .categories-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .just-for-parent {
+        grid-template-columns: 1fr;
+    }
+    .baner-image img {
+        width: 100%;
+        height: auto;
+    }
+    .first-cart img, .images .img img {
+        height: auto;
+    }
+    .spacification h5, .title-area .৳, .title-area h3 {
+        font-size: 16px;
+    }
+}
